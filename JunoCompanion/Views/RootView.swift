@@ -249,9 +249,16 @@ struct RootView: View {
                     Button {
                         engine.markMedicationTaken(med.id)
                     } label: {
-                        Image(systemName: "checkmark.circle.fill")
-                            .font(.title2)
-                            .foregroundStyle(.green)
+                        HStack(spacing: 4) {
+                            Image(systemName: "checkmark.circle.fill")
+                                .font(.title3)
+                            Text("Taken")
+                                .font(.caption.weight(.bold))
+                        }
+                        .padding(.horizontal, 12)
+                        .padding(.vertical, 8)
+                        .background(Color.green, in: Capsule())
+                        .foregroundStyle(.white)
                     }
                     .buttonStyle(.plain)
                 }

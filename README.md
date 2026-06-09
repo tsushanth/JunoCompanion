@@ -1,5 +1,9 @@
 # Juno Companion
 
+<p align="center">
+  <img src="docs/demo.gif" alt="Juno Companion demo" width="280" />
+</p>
+
 A SwiftUI demo of the **low-energy logging surface** for
 [Juno (YC F25)](https://apps.apple.com/us/app/juno-chronic-illness-support/id6749455368) —
 the chronic-illness AI companion with 90K users and a 4.8 star rating.

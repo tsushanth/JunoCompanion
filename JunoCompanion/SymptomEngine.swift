@@ -54,7 +54,11 @@ final class SymptomEngine {
 
     func markMedicationTaken(_ id: String) {
         guard let i = medications.firstIndex(where: { $0.id == id }) else { return }
-        medications[i].lastTakenAt = Date()
+        // Explicit array reassignment — @Observable doesn't always catch
+        // struct-element mutations nested inside an array property.
+        var copy = medications
+        copy[i].lastTakenAt = Date()
+        medications = copy
         updateActivity()
     }
 
