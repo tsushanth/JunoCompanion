@@ -1,0 +1,463 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02165153AFCC33D1BFFBA3E7 /* FlareAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9A74C5B06668332DD0584F2 /* FlareAttributes.swift */; };
+		0BAD636FAF9D6B0B6F676B14 /* FlareAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9A74C5B06668332DD0584F2 /* FlareAttributes.swift */; };
+		189E6428E59782D679F87A6F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B37D6750E28500A40455A24F /* RootView.swift */; };
+		37B3842D752C8CF29EC3E4D1 /* SymptomEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAC98CE0AE054929FA54FF0D /* SymptomEngine.swift */; };
+		4E4B4BAD968E0D4ACCAB128E /* JunoCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CDD1A617EB2BA66789C2F75 /* JunoCompanionApp.swift */; };
+		92248B5EB49AD613AD94B109 /* JunoWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BC34D3BE8BDA3452AC78792 /* JunoWidgetBundle.swift */; };
+		A13A730ECF98E8DDD6D27A8B /* JunoCompanionLiveActivity.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C269C66C8D1196CCB5DAD02E /* JunoCompanionLiveActivity.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		AD6CBD8F97AF606BA9FF2FC8 /* VoiceLogRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED454E1409DF5609E3C3BF9A /* VoiceLogRecognizer.swift */; };
+		CD63B7EBF4AC9B125E8782EC /* JunoModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28E24FCA5BA60487E09D1221 /* JunoModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5DF8B7A9F5D18399C3CA7512 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D569C2F06F369A34952DFB3B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 24C2B72B7C57FF311B55F402;
+			remoteInfo = JunoCompanionLiveActivity;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		63BF5556643FE66489ECE8EC /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A13A730ECF98E8DDD6D27A8B /* JunoCompanionLiveActivity.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1C71D64FD001CC98AA755CE7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		28B412035EC97E6904786B3F /* JunoCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = JunoCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		28E24FCA5BA60487E09D1221 /* JunoModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JunoModels.swift; sourceTree = "<group>"; };
+		655228C22B9CAF7E7E335B1C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		7CDD1A617EB2BA66789C2F75 /* JunoCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JunoCompanionApp.swift; sourceTree = "<group>"; };
+		9BC34D3BE8BDA3452AC78792 /* JunoWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JunoWidgetBundle.swift; sourceTree = "<group>"; };
+		A9A74C5B06668332DD0584F2 /* FlareAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlareAttributes.swift; sourceTree = "<group>"; };
+		B37D6750E28500A40455A24F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C269C66C8D1196CCB5DAD02E /* JunoCompanionLiveActivity.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = JunoCompanionLiveActivity.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DAC98CE0AE054929FA54FF0D /* SymptomEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymptomEngine.swift; sourceTree = "<group>"; };
+		ED454E1409DF5609E3C3BF9A /* VoiceLogRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceLogRecognizer.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		098908103F08E5B821428C09 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				ED454E1409DF5609E3C3BF9A /* VoiceLogRecognizer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		0C6591194A005A314DA6EA5E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				28B412035EC97E6904786B3F /* JunoCompanion.app */,
+				C269C66C8D1196CCB5DAD02E /* JunoCompanionLiveActivity.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		41D2FDC9BC0C68E68CEAEA7D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B37D6750E28500A40455A24F /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8F165E3D34A544B7ED0E59C9 = {
+			isa = PBXGroup;
+			children = (
+				94505BD7046B90678964CA75 /* JunoCompanion */,
+				9F6746B9BD2E912EE61C1BDD /* JunoCompanionLiveActivity */,
+				0C6591194A005A314DA6EA5E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		94505BD7046B90678964CA75 /* JunoCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				1C71D64FD001CC98AA755CE7 /* Info.plist */,
+				7CDD1A617EB2BA66789C2F75 /* JunoCompanionApp.swift */,
+				DAC98CE0AE054929FA54FF0D /* SymptomEngine.swift */,
+				098908103F08E5B821428C09 /* Audio */,
+				CD7BA96FF574C18B660DFD5B /* Models */,
+				41D2FDC9BC0C68E68CEAEA7D /* Views */,
+			);
+			path = JunoCompanion;
+			sourceTree = "<group>";
+		};
+		9F6746B9BD2E912EE61C1BDD /* JunoCompanionLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				A9A74C5B06668332DD0584F2 /* FlareAttributes.swift */,
+				655228C22B9CAF7E7E335B1C /* Info.plist */,
+				9BC34D3BE8BDA3452AC78792 /* JunoWidgetBundle.swift */,
+			);
+			path = JunoCompanionLiveActivity;
+			sourceTree = "<group>";
+		};
+		CD7BA96FF574C18B660DFD5B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				28E24FCA5BA60487E09D1221 /* JunoModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		24C2B72B7C57FF311B55F402 /* JunoCompanionLiveActivity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D7F389DD233E56470D9053B /* Build configuration list for PBXNativeTarget "JunoCompanionLiveActivity" */;
+			buildPhases = (
+				F78AD08BE1840F1049F543CE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JunoCompanionLiveActivity;
+			packageProductDependencies = (
+			);
+			productName = JunoCompanionLiveActivity;
+			productReference = C269C66C8D1196CCB5DAD02E /* JunoCompanionLiveActivity.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		82A1E31D76D3653150D6288E /* JunoCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2EE1DD91E58E46DD44A1FDCD /* Build configuration list for PBXNativeTarget "JunoCompanion" */;
+			buildPhases = (
+				4E766E3B684A32DE797ED3F1 /* Sources */,
+				63BF5556643FE66489ECE8EC /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				735B08775FCC2F3F8213BD3A /* PBXTargetDependency */,
+			);
+			name = JunoCompanion;
+			packageProductDependencies = (
+			);
+			productName = JunoCompanion;
+			productReference = 28B412035EC97E6904786B3F /* JunoCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D569C2F06F369A34952DFB3B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					24C2B72B7C57FF311B55F402 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					82A1E31D76D3653150D6288E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F50B49ED87CBDFE9465BC4EE /* Build configuration list for PBXProject "JunoCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8F165E3D34A544B7ED0E59C9;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				82A1E31D76D3653150D6288E /* JunoCompanion */,
+				24C2B72B7C57FF311B55F402 /* JunoCompanionLiveActivity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4E766E3B684A32DE797ED3F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BAD636FAF9D6B0B6F676B14 /* FlareAttributes.swift in Sources */,
+				4E4B4BAD968E0D4ACCAB128E /* JunoCompanionApp.swift in Sources */,
+				CD63B7EBF4AC9B125E8782EC /* JunoModels.swift in Sources */,
+				189E6428E59782D679F87A6F /* RootView.swift in Sources */,
+				37B3842D752C8CF29EC3E4D1 /* SymptomEngine.swift in Sources */,
+				AD6CBD8F97AF606BA9FF2FC8 /* VoiceLogRecognizer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F78AD08BE1840F1049F543CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02165153AFCC33D1BFFBA3E7 /* FlareAttributes.swift in Sources */,
+				92248B5EB49AD613AD94B109 /* JunoWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		735B08775FCC2F3F8213BD3A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 24C2B72B7C57FF311B55F402 /* JunoCompanionLiveActivity */;
+			targetProxy = 5DF8B7A9F5D18399C3CA7512 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		04674F63E867644C7DF9E3A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		089F3E3097228892366B3E9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = JunoCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.junocompanion.JunoCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		10607665F58118513F6E6E32 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = JunoCompanionLiveActivity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.junocompanion.JunoCompanion.LiveActivity;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6006D06671F3C9A7308DBADC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		7711F29EE431994357B91C5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = JunoCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.junocompanion.JunoCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A46367A60D9EDACC43BF808F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = JunoCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.junocompanion.JunoCompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2EE1DD91E58E46DD44A1FDCD /* Build configuration list for PBXNativeTarget "JunoCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7711F29EE431994357B91C5A /* Debug */,
+				A46367A60D9EDACC43BF808F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4D7F389DD233E56470D9053B /* Build configuration list for PBXNativeTarget "JunoCompanionLiveActivity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				089F3E3097228892366B3E9A /* Debug */,
+				10607665F58118513F6E6E32 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F50B49ED87CBDFE9465BC4EE /* Build configuration list for PBXProject "JunoCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6006D06671F3C9A7308DBADC /* Debug */,
+				04674F63E867644C7DF9E3A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D569C2F06F369A34952DFB3B /* Project object */;
+}
